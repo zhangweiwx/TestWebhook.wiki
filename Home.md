@@ -1,6 +1,6 @@
 Welcome to the TestWebhook wiki!
 
-```console
+```shell
 foo@bar:~$ whoami
 foo
 $x_n$
